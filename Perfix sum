@@ -1,0 +1,44 @@
+🟢 LEVEL 1 — PURE PREFIX SUM (FOUNDATION)
+
+1. 303. Range Sum Query - Immutable
+2. 1480. Running Sum of 1d Array
+3. 1732. Find the Highest Altitude
+4. 1854. Maximum Population Year
+5. 2485. Find the Pivot Integer
+
+🟡 LEVEL 2 — PREFIX + SIMPLE OBSERVATION
+
+6. 724. Find Pivot Index
+7. 1422. Maximum Score After Splitting a String
+8. 2270. Number of Ways to Split Array
+
+🟠 LEVEL 3 — PREFIX + COUNTING / HASHMAP
+
+9. 974. Subarray Sums Divisible by K
+10. 1248. Count Number of Nice Subarrays
+11. 1524. Number of Sub-arrays With Odd Sum
+12. 2845. Count of Interesting Subarrays
+
+🔵 LEVEL 4 — PREFIX + SLIDING WINDOW HYBRID
+
+13. 209. Minimum Size Subarray Sum
+14. 713. Subarray Product Less Than K
+15. 1208. Get Equal Substrings Within Budget
+
+🟣 LEVEL 5 — PREFIX XOR (VERY IMPORTANT)
+
+16. 1310. XOR Queries of a Subarray
+17. 1442. Count Triplets That Can Form Two Arrays of Equal XOR
+18. 1829. Maximum XOR for Each Query
+
+🔴 LEVEL 6 — PREFIX + DIFFERENCE ARRAY
+
+19. 1094. Car Pooling
+20. 2536. Increment Submatrices by One
+
+🟤 LEVEL 7 — ADVANCED PREFIX (HARD CORE)
+
+21. 1590. Make Sum Divisible by P
+22. 3381. Maximum Subarray Sum With Length Divisible by K
+23. 862. Shortest Subarray with Sum at Least K
+24. 2302. Count Subarrays With Score Less Than K
