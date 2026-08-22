@@ -139,4 +139,18 @@
 
 
 idk the solution
-https://leetcode.com/discuss/post/1421431/josh-technologies-oa-sde-2022-grad-by-an-xvzp/
+1. https://leetcode.com/discuss/post/1421431/josh-technologies-oa-sde-2022-grad-by-an-xvzp/
+
+thought: i thought about it, now we gotta do BFS 1 getting sum of all tree say X
+
+then another BFS, we find d for level 1 to last, ofc removing -ve ones
+
+then for every d we find max A coz A can inc, and we gotta match for the AP, so for element element we have to find it,
+then we found A and we have d and ofc depth , we find SUM of the AP say Y;
+then ans = min (X-Y)
+
+thats O(n^2) we can use binary search optimise, to nlogn
+
+cant find optimised one
+
+aukat dikhadi question n haha
