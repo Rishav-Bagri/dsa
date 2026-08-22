@@ -35,7 +35,7 @@ LEVEL 3
 LEVEL 4
 74 Search a 2D Matrix
 240 Search a 2D Matrix II
-378 Kth Smallest Element in a Sorted Matrix
+
 
 LEVEL 5
 875 Koko Eating Bananas
@@ -44,6 +44,7 @@ LEVEL 5
 1552 Magnetic Force Between Two Balls
 1760 Minimum Limit of Balls in a Bag
 410. Split Array Largest Sum
+378 Kth Smallest Element in a Sorted Matrix
 
 SKIP
 300 Longest Increasing Subsequence
