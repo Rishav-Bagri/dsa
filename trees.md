@@ -135,3 +135,8 @@
 - [ ] [3559. Number of Ways to Assign Edge Weights II](https://leetcode.com/problems/number-of-ways-to-assign-edge-weights-ii/)
 - [ ] [3562. Maximum Profit from Trading Stocks with Discounts](https://leetcode.com/problems/maximum-profit-from-trading-stocks-with-discounts/)
 - [ ] [3997. Count Dominant Nodes in a Binary Tree](https://leetcode.com/problems/count-dominant-nodes-in-a-binary-tree/)
+
+
+
+idk the solution
+https://leetcode.com/discuss/post/1421431/josh-technologies-oa-sde-2022-grad-by-an-xvzp/
