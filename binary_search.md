@@ -39,6 +39,7 @@
 - 240\. Search a 2D Matrix II
 
 ## Level 5
+- https://leetcode.com/problems/first-bad-version/description/?envType=daily-question&envId=2027-01-01
 - 875\. Koko Eating Bananas
 - 1011\. Capacity To Ship Packages Within D Days
 - 1283\. Find the Smallest Divisor Given a Threshold
